@@ -18,7 +18,7 @@ app.use(cors()); // Enable CORS for all routes
 const db = mysql.createConnection({
     host: 'localhost',
     user: 'root',
-    password: 'Pvrk@2005',
+    password: 'Nithin@2003',
     database: 'user_auth',
 });
 
